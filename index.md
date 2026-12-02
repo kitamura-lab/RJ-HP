@@ -3,7 +3,7 @@
 [トップ](https://cs.kwansei.ac.jp/~kitamura/index.html) > [講義](https://cs.kwansei.ac.jp/~kitamura/courses.html) > 領域実習
 
 # 領域実習B(2026年度)
-Last updated at 2026/11/28 13:37:17
+Last updated at 2026/12/02 16:06:54
 
 [200字作文の書き方](200字作文.html)
 
@@ -45,11 +45,11 @@ Last updated at 2026/11/28 13:37:17
 
 [ex5-26.mp4](images/ex5-26.MP4)中の青いヘルメットを抽出し，その中心座標が前のフレームより4ピクセル以上移動している場合はその領域を赤枠で，そうでない場合は緑枠で，元の動画に描画せよ．ヘルメット抽出には[best260408.pt](https://kwansei.box.com/s/a1e3ov17fqwhofxp7zq7udie39q70ybg)を用いてもよい．ヘルメットの移動量検出にはYOLOのtrack機能を用いてもよい．
 
-<!-- ## 課題7(ex7.py)
+## 課題7(ex7.py)
 
 ex6.pyを改良し，赤枠のヘルメットが3個以上ある場合はTEAM MOVING，そうでない場合はTEAM STATIONARYの文字列を画面の右上に表示しなさい．
 
-## 課題8(ex8.py)
+<!-- ## 課題8(ex8.py)
 
 ex7.pyを改良し，スナップしたフレームを求めなさい．スナップはTEAM STATIONARYが１秒（30フレーム）以上継続し，TEAM MOVINGになったフレームとする．
 
